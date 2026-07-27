@@ -1,0 +1,16 @@
+name: DCVC
+id: ari:cloud:compass:e489ce12-950f-402e-8d4e-940f40450fe5:component/d3e19302-71bb-4ac1-ba88-53bb212819ec/140d4097-a6d1-40d7-b112-fe8a7dd47ca2
+description: Deep Contextual Video Compression
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/groupe-carvi/DCVC
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
